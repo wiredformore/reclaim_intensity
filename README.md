@@ -21,6 +21,8 @@ The two skills below are the hands-on tools from the session. Use the EFT Genera
 
 The two work together. The Task Audit writes a short pre-task EFT for each task you're avoiding, using the EFT Generator's format, so you can settle the feeling right before you start.
 
+Prefer a visual worksheet to a chat? There's also a **[Visual Task Audit](tools/task-audit.html)**, a single web page you open in your browser. No Claude needed. See "Visual Task Audit" below.
+
 ## Download
 
 Download the skill files from the [`downloads`](downloads) folder:
@@ -74,6 +76,23 @@ Try:
 - "Let's do my weekly task audit."
 - "Here's my task list. Help me plan my week."
 
+### Visual Task Audit (no Claude needed)
+
+A grid version of the same audit. You fill in one row per task:
+
+- **Task**
+- **Energy required:** click a green, amber, or red face
+- **Emotion avoiding:** type it, or click "Pick a word or image" to choose a word like Dread, Shame, or Boredom, or add your own picture
+- **External tools:** click the icons for a snack or drink, music or sound, a change of place, or a body double
+- **Messy step:** the smallest first step
+- **Time assigned:** when you'll do it
+
+**To use it:** download [`tools/task-audit.html`](tools/task-audit.html) (open the file, click the download icon in the top right, or choose **Download raw file**), then double-click it. It opens in your web browser and works offline, apart from the page fonts.
+
+- Your tasks save in your own browser on that computer, and nowhere else. Clear your browser data and they're gone.
+- **Copy plan** puts your grid on the clipboard as a table you can paste into a Google Doc or Word.
+- You can add your own mood images by uploading, dropping, or pasting one on the emotion cell.
+
 ## What's in this repo
 
 ```
@@ -82,15 +101,18 @@ reclaim-intensity/
 ├── downloads/
 │   ├── eft-generator.skill
 │   └── weekly-task-audit.skill
-└── skills/
-    ├── eft-generator/
-    │   └── SKILL.md
-    └── weekly-task-audit/
-        └── SKILL.md
+├── skills/
+│   ├── eft-generator/
+│   │   └── SKILL.md
+│   └── weekly-task-audit/
+│       └── SKILL.md
+└── tools/
+    └── task-audit.html
 ```
 
 - `downloads/` holds the ready-to-upload `.skill` files.
 - `skills/` holds the readable source for each skill, so you can see exactly what Claude is told to do.
+- `tools/` holds the Visual Task Audit worksheet, a single web page you can open in any browser.
 
 ## Good to know
 
