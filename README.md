@@ -2,9 +2,11 @@
  
 Two Claude skills from the **Reclaim Intensity After Burnout** webinar by [Ian Mai](https://ianmai.co), built for ADHD brains that need fast, practical tools to get unstuck and plan a realistic week.
  
+> ### 🎥 Missed it? [Watch the full webinar recording on YouTube](https://youtu.be/RaNUwEolqA4)
+ 
 ## About the webinar
  
-**Reclaim Intensity After Burnout** originally aired December 21 at 4:00 PM US Central.
+**Reclaim Intensity After Burnout** originally aired December 21 at 4:00 PM US Central. **[Watch the full recording on YouTube](https://youtu.be/RaNUwEolqA4).**
  
 It's for highly successful professionals who are quietly suffering. The goal is to give you tools to:
  
@@ -22,6 +24,14 @@ The two skills below are the hands-on tools from the session. Use the EFT Genera
 The two work together. The Task Audit writes a short pre-task EFT for each task you're avoiding, using the EFT Generator's format, so you can settle the feeling right before you start.
  
 Prefer a visual worksheet to a chat? There's also a **[Visual Task Audit](tools/task-audit.html)**, a single web page you open in your browser. No Claude needed. See "Visual Task Audit" below.
+ 
+## Watch the replay
+ 
+Start here if you want the full walkthrough of how to use these tools.
+ 
+[![Watch the Reclaim Intensity After Burnout webinar replay](https://img.youtube.com/vi/RaNUwEolqA4/hqdefault.jpg)](https://youtu.be/RaNUwEolqA4)
+ 
+**[Watch the webinar replay on YouTube](https://youtu.be/RaNUwEolqA4)**
  
 ## Download
  
@@ -41,6 +51,8 @@ On the file page, click the download icon (top right of the file view), or open 
 **If you can't upload skills:** open the skill's `SKILL.md` file (in the [`skills`](skills) folder), copy the whole thing, and paste it into the start of a new chat, or into the instructions of a Claude Project. Then tell Claude what you need.
  
 ## How to use
+ 
+Not sure where to start? [Watch the webinar replay](https://youtu.be/RaNUwEolqA4) first, then come back here.
  
 ### EFT Generator
  
@@ -124,4 +136,6 @@ reclaim-intensity/
 ## About
  
 Created by Ian Mai, ADHD-informed performance coach and keynote speaker, for the Reclaim Intensity After Burnout webinar. Learn more at [ianmai.co](https://ianmai.co).
+ 
+**Watch the webinar recording:** [youtu.be/RaNUwEolqA4](https://youtu.be/RaNUwEolqA4)
  
